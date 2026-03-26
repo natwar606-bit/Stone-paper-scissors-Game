@@ -1,0 +1,93 @@
+*{
+    margin: 0px;
+      padding: 0px;
+}
+.hadding{
+    background-color: rgb(131, 163, 219);
+       display: flex;
+          justify-content: center;
+             align-items: center;
+                  font-size: 27px;
+                       margin-bottom: 70px;
+}
+.choice:hover{
+    border: 1px solid black;
+}
+#choice1{
+    background-image: url(rock-scissors-paper-color-icon-260nw-2514654275.jpg);
+            background-size: cover;
+
+    
+}
+
+#choice2{
+        background-image: url(rock-scissors-paper-color-icon-260nw-25146542757.jpg);
+             background-size: cover;
+}
+#choice3{
+        background-image:url(rock-scissors-paper-color-icon-260nw-25146542756.jpg) ;
+             background-size: cover;
+}
+
+.choice{
+    font-size: 20px;
+      background-color: rgb(175, 146, 196);
+         border-radius: 50%;
+             height: 7rem;
+                 width: 7rem;
+                     display: flex;
+                         justify-content: center;
+                               align-items: center;
+
+}
+.choices{
+    gap: 3rem;
+       display: flex;
+          justify-content: center;
+               align-items: center;
+                 margin-bottom:70px ;
+}
+.result{
+    font-weight: 20px;
+    height: 5rem;
+    width: 5rem;
+   
+    font-size:30px; 
+}
+.fullResult{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.com_score,.you_score{
+margin-left: 13px;
+}
+.massage{
+
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:40px ;
+}
+.x{
+    /* height: 4rem; */
+    /* width: 4rem; */
+    background-color: red;
+    border-radius: 1rem;
+    padding: 1rem;
+
+}
+.inbutton{
+    
+    border-color: aqua;
+    /* font-size: 40px; */
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.button{
+    font-size: 30px;
+}
